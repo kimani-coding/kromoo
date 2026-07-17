@@ -16,15 +16,9 @@ body {
   overflow-x: hidden;
 }
 
-/* ---------- Tipografía display ----------
-   MEDIDO sobre el archivo real de la fuente Anton: las tildes (Í, Ó, É)
-   suben 1.10em sobre la baseline y una coma baja -0.12em → dos renglones
-   necesitan mínimo 1.23 de line-height para no tocarse. Fijamos 1.28.
-
-   El !important es NECESARIO: las utilidades responsive de Tailwind
-   (md:text-6xl, etc.) fijan line-height:1 y quedan después en el CSS
-   compilado, así que sin !important ganan ellas y las tildes se comen
-   el renglón de arriba. No quitarlo. */
+/* Anton: los diacríticos suben 1.10em y la coma baja -0.12em → mínimo 1.23
+   de line-height entre renglones. El !important evita que las utilidades
+   text-* de Tailwind (line-height:1) lo pisen. No bajar de 1.25. */
 .font-display {
   font-family: "Anton", "Archivo", sans-serif;
   font-weight: 400;

@@ -2,14 +2,12 @@ import { lazy, Suspense } from "react";
 import { ArrowRight } from "lucide-react";
 import { hero, marqueeWords } from "../content.js";
 
-// El fondo 3D (three.js, ~900 KB) se carga en diferido para que el texto
-// del hero aparezca al instante — mejora LCP y la nota de Core Web Vitals.
+// three.js en diferido: mejora LCP
 const Background3D = lazy(() => import("./Background3D.jsx"));
 
 export default function Hero() {
   return (
     <section id="top" className="relative min-h-screen flex flex-col justify-center overflow-hidden">
-      {/* Fondo 3D animado (carga diferida) */}
       <Suspense fallback={null}>
         <Background3D />
       </Suspense>
@@ -34,18 +32,15 @@ export default function Hero() {
         </p>
 
         <div className="mt-10 flex flex-wrap items-center gap-4">
-          {/* CTA principal: lleno, color de marca, lleva a contacto */}
           <a href="#contacto" className="group inline-flex items-center gap-2 bg-[#4f7fff] hover:bg-[#3d6bf0] text-white text-[12px] font-semibold tracking-[0.18em] px-7 py-4 rounded-sm transition-colors">
             {hero.primaryCta}
             <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
           </a>
-          {/* CTA secundario: contorno, lleva a servicios */}
           <a href="#servicios" className="inline-flex items-center border border-white/25 hover:border-white text-white text-[12px] font-semibold tracking-[0.18em] px-7 py-4 rounded-sm transition-colors">
             {hero.secondaryCta}
           </a>
         </div>
 
-        {/* Microcopy de confianza */}
         <p className="mt-5 text-[12px] tracking-wide text-white/35">
           Respuesta en menos de 24 h · Primera consulta sin compromiso
         </p>

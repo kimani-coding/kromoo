@@ -9,7 +9,6 @@ export default function Footer() {
           <div>
             <img src={logo} alt="kromoo solutions" className="h-7 w-auto object-contain mb-5" draggable="false" />
             <p className="text-white/45 text-sm leading-relaxed max-w-sm">{footer.blurb}</p>
-            {/* Solo se muestran las redes con URL configurada en content.js */}
             {footer.socials.some((s) => s.url) && (
               <div className="flex gap-3 mt-7">
                 {footer.socials

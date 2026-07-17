@@ -131,7 +131,6 @@ export default function Contact() {
             )}
           </button>
 
-          {/* Microcopy de confianza (texto en content.js → contact.note) */}
           {contact.note && (
             <p className="text-white/35 text-xs tracking-wide">{contact.note}</p>
           )}

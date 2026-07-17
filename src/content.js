@@ -79,7 +79,6 @@ export const process = {
   ],
 };
 
-// Banda de llamada a la acción entre Proceso y Contacto
 export const ctaBanner = {
   heading: "TU SIGUIENTE NIVEL EMPIEZA CON UNA CONVERSACIÓN",
   sub: "Cuéntanos tu idea, necesidad o reto y te decimos cómo darle forma.",
@@ -93,7 +92,6 @@ export const contact = {
     "¿Tienes una idea, una necesidad o un reto? Nosotros le damos forma. Escríbenos y empecemos tu evolución.",
   email: "hola@kromoosolutions.com",
   location: "Operamos en todo el mundo",
-  // Microcopy de confianza que aparece bajo el botón de enviar
   note: "Respondemos en menos de 24 horas. Sin compromiso.",
 };
 
@@ -120,8 +118,7 @@ export const footer = {
       ],
     },
   ],
-  // Redes sociales: pon la URL real para que aparezca el botón.
-  // Con url vacía ("") el botón NO se muestra (así evitamos enlaces muertos).
+  // sin url ⇒ el botón no se pinta
   socials: [
     { label: "Instagram", url: "" },
     { label: "LinkedIn", url: "" },

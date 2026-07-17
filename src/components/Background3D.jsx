@@ -238,8 +238,7 @@ function CameraRig({ mouse }) {
 export default function Background3D() {
   const mouse = useRef({ x: 0, y: 0 });
   const [reducedMotion, setReducedMotion] = useState(false);
-  // En pantallas táctiles/pequeñas bajamos partículas y resolución:
-  // mismo aspecto, mucha menos batería y GPU.
+  // menos partículas y DPR en táctil/móvil
   const [isMobile] = useState(
     () => typeof window !== "undefined" && window.matchMedia("(max-width: 767px), (pointer: coarse)").matches
   );

@@ -2,8 +2,6 @@ import { ArrowRight } from "lucide-react";
 import { ctaBanner } from "../content.js";
 import { useReveal } from "../hooks/useReveal.js";
 
-// Banda de llamada a la acción entre Proceso y Contacto.
-// Textos en src/content.js → ctaBanner
 export default function CtaBanner() {
   const ref = useReveal();
   return (
