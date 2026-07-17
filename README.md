@@ -1,13 +1,37 @@
-# Kromoo Solutions — Web
+# Kromoo Solutions
 
-Landing page de Kromoo Solutions. React 19 + Vite + Tailwind CSS + Three.js (react-three-fiber).
+Web corporativa de [Kromoo Solutions](https://kromoosolutions.com) — estudio creativo tecnológico.
+
+## Stack
+
+React 19 · Vite · Tailwind CSS · Three.js (react-three-fiber)
+
+## Desarrollo
 
 ```bash
-npm install     # solo la primera vez
-npm run dev     # abre http://localhost:3000
-npm run build   # genera dist/ para producción
+npm install
+npm run dev      # http://localhost:3000
 ```
 
-**Toda la documentación** (dónde editar cada cosa, formulario de contacto, despliegue GitHub → Vercel, SEO, checklist de lanzamiento) está en [`GUIA-DESARROLLADOR.md`](./GUIA-DESARROLLADOR.md).
+## Build
 
-Atajo: todos los textos de la web se editan en `src/content.js`.
+```bash
+npm run build    # genera dist/
+npm run preview  # prueba el build en local
+```
+
+## Estructura
+
+- `src/content.js` — textos y contenido del sitio
+- `src/components/` — secciones de la página
+- `index.html` — meta tags y SEO
+
+El formulario de contacto usa Web3Forms; requiere `VITE_WEB3FORMS_KEY` (ver `.env.example`).
+
+## Deploy
+
+Push a `main` despliega automáticamente en Vercel.
+
+---
+
+© Kromoo Solutions. Todos los derechos reservados.
