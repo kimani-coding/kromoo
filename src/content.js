@@ -90,7 +90,7 @@ export const contact = {
   heading: "CUÉNTANOS TU PROYECTO",
   subtitle:
     "¿Tienes una idea, una necesidad o un reto? Nosotros le damos forma. Escríbenos y empecemos tu evolución.",
-  email: "hola@kromoosolutions.com",
+  email: "hola@kromoo.com",
   location: "Operamos en todo el mundo",
   note: "Respondemos en menos de 24 horas. Sin compromiso.",
 };

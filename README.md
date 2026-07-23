@@ -1,6 +1,6 @@
 # Kromoo Solutions
 
-Web corporativa de [Kromoo Solutions](https://kromoosolutions.com) — estudio creativo tecnológico.
+Web corporativa de [Kromoo Solutions](https://kromoo.com) — estudio creativo tecnológico.
 
 ## Stack
 
