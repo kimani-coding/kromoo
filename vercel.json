@@ -1,5 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/showroom", "destination": "https://kromoo-showroom.vercel.app/showroom" },
+    { "source": "/showroom/:path*", "destination": "https://kromoo-showroom.vercel.app/showroom/:path*" }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",
