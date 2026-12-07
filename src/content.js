@@ -73,7 +73,7 @@ export const process = {
   heading: "NUESTRO PROCESO",
   steps: [
     { n: "01", title: "Escucha & Diagnóstico", desc: "Analizamos tu situación, detectamos oportunidades y entendemos a dónde quieres llegar." },
-    { n: "02", title: "Estrategia & Concepto", desc: "Definimos la dirección creativa y tecnológica con un plan claro, coherente y medible." },
+    { n: "02", title: "Planificación y estrategias", desc: "Definimos la dirección creativa y tecnológica con un plan claro, coherente y medible." },
     { n: "03", title: "Diseño & Desarrollo", desc: "Damos forma a la solución: marca, diseño, web, tecnología e IA trabajando juntas." },
     { n: "04", title: "Lanzamiento & Evolución", desc: "Ponemos todo en marcha y acompañamos su crecimiento con datos y mejora continua." },
   ],
