@@ -1,11 +1,6 @@
 // ============================================================
 //  CONTENIDO DE LA WEB — edita aquí todos los textos del sitio
 // ============================================================
-import {
-  TrendingUp, Gem, PenTool, Code2, Cpu, Sparkles,
-  Bot, Megaphone, Compass, Layers, ShoppingBag,
-} from "lucide-react";
-
 export const brand = {
   name: "KROMOO",
   full: "kromoo solutions",
@@ -54,18 +49,19 @@ export const about = {
   ],
 };
 
+// img: prefijo de /public/services/<img>-A|B|C.webp
 export const services = [
-  { icon: TrendingUp, title: "Estrategia y Marketing", desc: "Definimos el camino para que cada marca comunique mejor, conecte con su público y crezca con coherencia.", tag: "01" },
-  { icon: Gem, title: "Branding", desc: "Creamos identidades de marca con personalidad, claridad y proyección, desde el naming hasta el estilo visual.", tag: "02" },
-  { icon: PenTool, title: "Diseño Gráfico", desc: "Piezas visuales que comunican, posicionan y refuerzan el valor de cada proyecto, en digital e impreso.", tag: "03" },
-  { icon: Code2, title: "Desarrollo Web", desc: "Webs, landing pages y espacios digitales pensados para comunicar, generar confianza y facilitar la acción.", tag: "04" },
-  { icon: Cpu, title: "Soluciones Tecnológicas", desc: "Herramientas digitales a medida para mejorar procesos, organización y productividad de cada negocio.", tag: "05" },
-  { icon: Sparkles, title: "Inteligencia Artificial", desc: "Integramos IA de forma práctica para automatizar, crear, analizar y optimizar con valor real.", tag: "06" },
-  { icon: Bot, title: "Automatización y Robótica", desc: "Conectamos procesos, software, electrónica y sistemas inteligentes para soluciones más eficientes.", tag: "07" },
-  { icon: Megaphone, title: "Comunicación Visual", desc: "Contenidos y recursos visuales para explicar mejor una marca, producto o servicio en cada canal.", tag: "08" },
-  { icon: Compass, title: "Consultoría Creativa", desc: "Ayudamos a definir qué necesita cada proyecto antes de invertir tiempo y recursos en desarrollarlo.", tag: "09" },
-  { icon: Layers, title: "Prototipado e Innovación", desc: "Convertimos ideas en prototipos, maquetas y conceptos para visualizar, probar y mejorar.", tag: "10" },
-  { icon: ShoppingBag, title: "Comercio Online", desc: "Creamos y potenciamos proyectos de venta digital con visión global de marca, producto y estrategia.", tag: "11" },
+  { img: "kromoo-01-estrategia-y-marketing", title: "Estrategia y Marketing", desc: "Definimos el camino para que cada marca comunique mejor, conecte con su público y crezca con coherencia.", tag: "01" },
+  { img: "kromoo-02-branding", title: "Branding", desc: "Creamos identidades de marca con personalidad, claridad y proyección, desde el naming hasta el estilo visual.", tag: "02" },
+  { img: "kromoo-03-diseno-grafico", title: "Diseño Gráfico", desc: "Piezas visuales que comunican, posicionan y refuerzan el valor de cada proyecto, en digital e impreso.", tag: "03" },
+  { img: "kromoo-04-desarrollo-web", title: "Desarrollo Web", desc: "Webs, landing pages y espacios digitales pensados para comunicar, generar confianza y facilitar la acción.", tag: "04" },
+  { img: "kromoo-05-soluciones-tecnologicas", title: "Soluciones Tecnológicas", desc: "Herramientas digitales a medida para mejorar procesos, organización y productividad de cada negocio.", tag: "05" },
+  { img: "kromoo-06-inteligencia-artificial", title: "Inteligencia Artificial", desc: "Integramos IA de forma práctica para automatizar, crear, analizar y optimizar con valor real.", tag: "06" },
+  { img: "kromoo-07-automatizacion-y-robotica", title: "Automatización y Robótica", desc: "Conectamos procesos, software, electrónica y sistemas inteligentes para soluciones más eficientes.", tag: "07" },
+  { img: "kromoo-08-comunicacion-visual", title: "Comunicación Visual", desc: "Contenidos y recursos visuales para explicar mejor una marca, producto o servicio en cada canal.", tag: "08" },
+  { img: "kromoo-09-consultoria-creativa", title: "Consultoría Creativa", desc: "Ayudamos a definir qué necesita cada proyecto antes de invertir tiempo y recursos en desarrollarlo.", tag: "09" },
+  { img: "kromoo-10-prototipado-e-innovacion", title: "Prototipado e Innovación", desc: "Convertimos ideas en prototipos, maquetas y conceptos para visualizar, probar y mejorar.", tag: "10" },
+  { img: "kromoo-11-comercio-online", title: "Comercio Online", desc: "Creamos y potenciamos proyectos de venta digital con visión global de marca, producto y estrategia.", tag: "11" },
 ];
 
 export const process = {

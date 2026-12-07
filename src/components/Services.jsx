@@ -1,21 +1,16 @@
 import { services } from "../content.js";
 import { useReveal } from "../hooks/useReveal.js";
+import ServiceCarousel from "./ServiceCarousel.jsx";
 
 function ServiceCard({ s, index }) {
   const ref = useReveal();
-  const Icon = s.icon;
   return (
     <div
       ref={ref}
       className="reveal group relative p-8 border border-white/5 hover:border-white/15 bg-white/[0.015] hover:bg-white/[0.04] transition-all duration-500 rounded-sm"
       style={{ transitionDelay: `${(index % 3) * 90}ms` }}
     >
-      <div className="flex items-start justify-between mb-7">
-        <div className="w-12 h-12 flex items-center justify-center rounded-sm bg-white/5 group-hover:bg-[#4f7fff]/15 transition-colors duration-500">
-          <Icon size={22} className="text-white/80 group-hover:text-[#4f7fff] transition-colors duration-500" strokeWidth={1.5} />
-        </div>
-        <span className="font-display text-white/10 text-3xl group-hover:text-white/20 transition-colors">{s.tag}</span>
-      </div>
+      <ServiceCarousel img={s.img} title={s.title} tag={s.tag} />
       <h3 className="text-white font-archivo font-semibold text-lg mb-3">{s.title}</h3>
       <p className="text-white/45 text-sm leading-relaxed group-hover:text-white/60 transition-colors">{s.desc}</p>
       <div className="mt-6 h-px w-0 group-hover:w-full bg-[#4f7fff]/50 transition-all duration-500" />
